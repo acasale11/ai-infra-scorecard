@@ -1,14 +1,14 @@
 ticker,company,cik,last_form,last_filed,median_gap_days,next_filing_estimate,basis
-ASML,ASML Holding,0000937966,6-K,2026-10-14,35,2026-11-18,estimated from the last 6 filings
-TSM,TSMC,0001046179,6-K,2026-11-13,7,2026-11-20,estimated from the last 6 filings
 NVDA,NVIDIA,0001045810,10-Q,2026-08-26,91,2026-11-25,estimated from the last 6 filings
+TSM,TSMC,0001046179,6-K,2026-11-13,7,2026-11-27,estimated from the last 6 filings
 MRVL,Marvell Technology,0001835632,10-Q,2026-08-28,92,2026-11-28,estimated from the last 6 filings
 CRDO,Credo Technology,0001807794,10-Q,2026-09-02,89,2026-11-30,estimated from the last 6 filings
 CIEN,Ciena,0000936395,10-Q,2026-09-03,91,2026-12-03,estimated from the last 6 filings
 NBIS,Nebius Group,0001513845,6-K,2026-11-12,21,2026-12-03,estimated from the last 6 filings
-ARM,Arm Holdings,0001973239,6-K,2026-11-04,31,2026-12-05,estimated from the last 6 filings
 AVGO,Broadcom,0001730168,10-Q,2026-09-10,91,2026-12-10,estimated from the last 6 filings
 ORCL,Oracle,0001341439,10-Q,2026-09-11,90,2026-12-10,estimated from the last 6 filings
+ARM,Arm Holdings,0001973239,6-K,2026-11-23,19,2026-12-12,estimated from the last 6 filings
+ASML,ASML Holding,0000937966,6-K,2026-10-14,35,2026-12-23,estimated from the last 6 filings
 APLD,Applied Digital,0001144879,10-Q,2026-10-07,90,2027-01-05,estimated from the last 6 filings
 MU,Micron Technology,0000723125,10-K,2026-10-09,98,2027-01-15,estimated from the last 6 filings
 META,Meta Platforms,0001326801,10-Q,2026-10-22,91,2027-01-21,estimated from the last 6 filings
