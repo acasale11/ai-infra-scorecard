@@ -1,0 +1,108 @@
+{
+  "_id": "68485678df3b9cdb553cba33",
+  "author": "ByteDance-Seed",
+  "cardData": {
+    "library_name": "seedvr",
+    "license": "apache-2.0",
+    "pipeline_tag": "video-to-video"
+  },
+  "config": {},
+  "createdAt": "2025-06-10T15:59:52.000Z",
+  "disabled": false,
+  "downloads": 54506,
+  "gated": false,
+  "id": "ByteDance-Seed/SeedVR2-3B",
+  "lastModified": "2025-06-22T08:35:30.000Z",
+  "library_name": "seedvr",
+  "likes": 152,
+  "model-index": null,
+  "modelId": "ByteDance-Seed/SeedVR2-3B",
+  "pipeline_tag": "video-to-video",
+  "private": false,
+  "sha": "37255ff8cccfb01071b87f635a5948ca8d53117c",
+  "siblings": [
+    {
+      "rfilename": ".gitattributes"
+    },
+    {
+      "rfilename": "README.md"
+    },
+    {
+      "rfilename": "apex-0.1-cp310-cp310-linux_x86_64.whl"
+    },
+    {
+      "rfilename": "apex-0.1-cp39-cp39-linux_x86_64.whl"
+    },
+    {
+      "rfilename": "assets/seedvr_logo.png"
+    },
+    {
+      "rfilename": "assets/teaser.png"
+    },
+    {
+      "rfilename": "ema_vae.pth"
+    },
+    {
+      "rfilename": "neg_emb.pt"
+    },
+    {
+      "rfilename": "pos_emb.pt"
+    },
+    {
+      "rfilename": "seedvr2_ema_3b.pth"
+    }
+  ],
+  "spaces": [
+    "ByteDance-Seed/SeedVR2-3B",
+    "bbqhan/SeedVR2-3B-Image-Upscale",
+    "Upsampler/seedvr2-3b",
+    "Aduc-sdr/SeedVR2-3B",
+    "Aduc-sdr/SeedVR2-7B",
+    "XCarleX/Aduc-sdr-cinematic-videoX",
+    "ymo2017/seedvr2-upscale",
+    "Imoveispr/Aduc-sdr-2_5",
+    "Aduc-sdr/Adduccccv",
+    "Aduc-sdr/Aduc-sdr-cinematic-video",
+    "aducsdr/Aduc-sdr-cinematic-video",
+    "aducsdr/SeedVR2-3B",
+    "aducsdr/Aduc_sdr",
+    "Carlosxxxxxx/Aduc-sdr-cinematic-video",
+    "Carlosxxxxxx/ltx-video-distilled1",
+    "XCarleX/ltx-video-distilled1",
+    "Eueuiaa/Test",
+    "terrykng/SeedVR2-3B",
+    "SubstanceSHIFT/SeedVR2-3B",
+    "adriano2005/SeedVR2-3B",
+    "Jccgts/SeedVR2-3B",
+    "Franklie456/SeedVR2-3B",
+    "Speedodude/Aduc-sdr-cinematic-videoX",
+    "Franxy789/SeedVR2-3B",
+    "muratsurmeli210/SeedVR2-3B",
+    "Arbadel/SeedVR2-3B",
+    "Airhdhw9273/SeedVR2-3B",
+    "omelhordaniel/SeedVR2-3B",
+    "Kauwa96/SeedVR2-3B-Image-Upscale",
+    "xiezhang66/SeedVR2-3B-Image-Upscale",
+    "xiezhang66/SeedVR2-3B-jxie",
+    "xiezhang66/SeedVR2-3B-Image-Upscale-gpu",
+    "John2J/SeedVR2-7B",
+    "Creatoast/rendereal-seedvr2-worker",
+    "ThunderingCondor702/seedvr2-3b",
+    "misterycomposet/SeedVR2-3B",
+    "Tamerator/SeedVR2-3B-test",
+    "Tamerator/SeedVR2-3B-official-test",
+    "alrobles/SeedVR2-3B",
+    "asyernoir/seedvr2-v25-upscaler",
+    "simshi/seedvr2-upscaler",
+    "simshi/seedvr2-image",
+    "LoloSemper/SeedVR2-3B"
+  ],
+  "tags": [
+    "seedvr",
+    "video-to-video",
+    "arxiv:2506.05301",
+    "license:apache-2.0",
+    "region:us"
+  ],
+  "usedStorage": 28147325131
+}

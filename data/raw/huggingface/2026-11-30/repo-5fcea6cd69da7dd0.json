@@ -1,0 +1,89 @@
+{
+  "_id": "67997de7482020a2dad33ff5",
+  "author": "SakanaAI",
+  "cardData": {
+    "base_model": [
+      "Qwen/Qwen2.5-1.5B-Instruct"
+    ],
+    "datasets": [
+      "tokyotech-llm/lmsys-chat-1m-synth",
+      "tokyotech-llm/swallow-magpie-ultra-v0.1",
+      "tokyotech-llm/swallow-swallow-gemma-magpie-v0.1"
+    ],
+    "language": [
+      "ja"
+    ],
+    "library_name": "transformers",
+    "license": "apache-2.0",
+    "pipeline_tag": "text-generation"
+  },
+  "config": {},
+  "createdAt": "2025-01-29T01:01:27.000Z",
+  "disabled": false,
+  "downloads": 3091,
+  "gated": false,
+  "gguf": {
+    "architecture": "qwen2",
+    "bos_token": "<|endoftext|>",
+    "chat_template": "{%- if tools %}\n    {{- '<|im_start|>system\\n' }}\n    {%- if messages[0]['role'] == 'system' %}\n        {{- messages[0]['content'] }}\n    {%- else %}\n        {{- '\u3042\u306a\u305f\u306f\u3001Sakana AI\u682a\u5f0f\u4f1a\u793e\u304c\u958b\u767a\u3057\u305fTinySwallow\u3067\u3059\u3002\u5c0f\u578b\u306a\u304c\u3089\u3001\u8aa0\u5b9f\u3067\u512a\u79c0\u306a\u30a2\u30b7\u30b9\u30bf\u30f3\u30c8\u3067\u3059\u3002' }}\n    {%- endif %}\n    {{- \"\\n\\n# Tools\\n\\nYou may call one or more functions to assist with the user query.\\n\\nYou are provided with function signatures within <tools></tools> XML tags:\\n<tools>\" }}\n    {%- for tool in tools %}\n        {{- \"\\n\" }}\n        {{- tool | tojson }}\n    {%- endfor %}\n    {{- \"\\n</tools>\\n\\nFor each function call, return a json object with function name and arguments within <tool_call></tool_call> XML tags:\\n<tool_call>\\n{\\\"name\\\": <function-name>, \\\"arguments\\\": <args-json-object>}\\n</tool_call><|im_end|>\\n\" }}\n{%- else %}\n    {%- if messages[0]['role'] == 'system' %}\n        {{- '<|im_start|>system\\n' + messages[0]['content'] + '<|im_end|>\\n' }}\n    {%- else %}\n        {{- '<|im_start|>system\\n\u3042\u306a\u305f\u306f\u3001Sakana AI\u682a\u5f0f\u4f1a\u793e\u304c\u958b\u767a\u3057\u305fTinySwallow\u3067\u3059\u3002\u5c0f\u578b\u306a\u304c\u3089\u3001\u8aa0\u5b9f\u3067\u512a\u79c0\u306a\u30a2\u30b7\u30b9\u30bf\u30f3\u30c8\u3067\u3059\u3002<|im_end|>\\n' }}\n    {%- endif %}\n{%- endif %}\n{%- for message in messages %}\n    {%- if (message.role == \"user\") or (message.role == \"system\" and not loop.first) or (message.role == \"assistant\" and not message.tool_calls) %}\n        {{- '<|im_start|>' + message.role + '\\n' + message.content + '<|im_end|>' + '\\n' }}\n    {%- elif message.role == \"assistant\" %}\n        {{- '<|im_start|>' + message.role }}\n        {%- if message.content %}\n            {{- '\\n' + message.content }}\n        {%- endif %}\n        {%- for tool_call in message.tool_calls %}\n            {%- if tool_call.function is defined %}\n                {%- set tool_call = tool_call.function %}\n            {%- endif %}\n            {{- '\\n<tool_call>\\n{\"name\": \"' }}\n            {{- tool_call.name }}\n            {{- '\", \"arguments\": ' }}\n            {{- tool_call.arguments | tojson }}\n            {{- '}\\n</tool_call>' }}\n        {%- endfor %}\n        {{- '<|im_end|>\\n' }}\n    {%- elif message.role == \"tool\" %}\n        {%- if (loop.index0 == 0) or (messages[loop.index0 - 1].role != \"tool\") %}\n            {{- '<|im_start|>user' }}\n        {%- endif %}\n        {{- '\\n<tool_response>\\n' }}\n        {{- message.content }}\n        {{- '\\n</tool_response>' }}\n        {%- if loop.last or (messages[loop.index0 + 1].role != \"tool\") %}\n            {{- '<|im_end|>\\n' }}\n        {%- endif %}\n    {%- endif %}\n{%- endfor %}\n{%- if add_generation_prompt %}\n    {{- '<|im_start|>assistant\\n' }}\n{%- endif %}\n",
+    "context_length": 32768,
+    "eos_token": "<|im_end|>",
+    "total": 1543714304,
+    "totalFileSize": 1125051232
+  },
+  "id": "SakanaAI/TinySwallow-1.5B-Instruct-GGUF",
+  "lastModified": "2025-01-30T12:17:00.000Z",
+  "library_name": "transformers",
+  "likes": 31,
+  "model-index": null,
+  "modelId": "SakanaAI/TinySwallow-1.5B-Instruct-GGUF",
+  "pipeline_tag": "text-generation",
+  "private": false,
+  "sha": "38c003aaf8be9d17af11dece1fbabeb873c567fa",
+  "siblings": [
+    {
+      "rfilename": ".gitattributes"
+    },
+    {
+      "rfilename": "GEMMA_TERMS_OF_USE"
+    },
+    {
+      "rfilename": "LICENSE"
+    },
+    {
+      "rfilename": "Notice"
+    },
+    {
+      "rfilename": "README.md"
+    },
+    {
+      "rfilename": "tinyswallow-1.5b-instruct-q5_k_m.gguf"
+    },
+    {
+      "rfilename": "tinyswallow-1.5b-instruct-q8_0.gguf"
+    }
+  ],
+  "spaces": [
+    "Hijiki-HF/blog_creation"
+  ],
+  "tags": [
+    "transformers",
+    "gguf",
+    "text-generation",
+    "ja",
+    "dataset:tokyotech-llm/lmsys-chat-1m-synth",
+    "dataset:tokyotech-llm/swallow-magpie-ultra-v0.1",
+    "dataset:tokyotech-llm/swallow-swallow-gemma-magpie-v0.1",
+    "arxiv:2501.16937",
+    "base_model:Qwen/Qwen2.5-1.5B-Instruct",
+    "base_model:quantized:Qwen/Qwen2.5-1.5B-Instruct",
+    "license:apache-2.0",
+    "endpoints_compatible",
+    "region:us",
+    "conversational"
+  ],
+  "transformersInfo": {
+    "auto_model": "AutoModel"
+  },
+  "usedStorage": 2771625152
+}
