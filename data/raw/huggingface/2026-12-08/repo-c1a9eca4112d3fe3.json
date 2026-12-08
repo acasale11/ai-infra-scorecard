@@ -1,0 +1,116 @@
+{
+  "_id": "65e5668ed4f76e7d1ba3d11a",
+  "author": "SakanaAI",
+  "cardData": {
+    "language": [
+      "ja"
+    ],
+    "license": "apache-2.0",
+    "pipeline_tag": "image-to-text",
+    "tags": [
+      "llava",
+      "vision-language"
+    ]
+  },
+  "config": {
+    "architectures": [
+      "LlavaForConditionalGeneration"
+    ],
+    "model_type": "llava",
+    "tokenizer_config": {
+      "bos_token": "<s>",
+      "eos_token": "</s>",
+      "pad_token": "<pad>",
+      "unk_token": "<unk>",
+      "use_default_system_prompt": false
+    }
+  },
+  "createdAt": "2024-03-04T06:13:34.000Z",
+  "disabled": false,
+  "downloads": 61,
+  "gated": false,
+  "id": "SakanaAI/EvoVLM-JP-v1-7B",
+  "lastModified": "2024-03-21T00:47:53.000Z",
+  "library_name": "transformers",
+  "likes": 38,
+  "model-index": null,
+  "modelId": "SakanaAI/EvoVLM-JP-v1-7B",
+  "pipeline_tag": "image-to-text",
+  "private": false,
+  "safetensors": {
+    "parameters": {
+      "F16": 7566743552
+    },
+    "total": 7566743552
+  },
+  "sha": "143b0920b4796823350571555ddcc727e76d7844",
+  "siblings": [
+    {
+      "rfilename": ".gitattributes"
+    },
+    {
+      "rfilename": "README.md"
+    },
+    {
+      "rfilename": "added_tokens.json"
+    },
+    {
+      "rfilename": "config.json"
+    },
+    {
+      "rfilename": "generation_config.json"
+    },
+    {
+      "rfilename": "model-00001-of-00004.safetensors"
+    },
+    {
+      "rfilename": "model-00002-of-00004.safetensors"
+    },
+    {
+      "rfilename": "model-00003-of-00004.safetensors"
+    },
+    {
+      "rfilename": "model-00004-of-00004.safetensors"
+    },
+    {
+      "rfilename": "model.safetensors.index.json"
+    },
+    {
+      "rfilename": "preprocessor_config.json"
+    },
+    {
+      "rfilename": "special_tokens_map.json"
+    },
+    {
+      "rfilename": "tokenizer.json"
+    },
+    {
+      "rfilename": "tokenizer.model"
+    },
+    {
+      "rfilename": "tokenizer_config.json"
+    }
+  ],
+  "spaces": [
+    "SakanaAI/EvoVLM-JP"
+  ],
+  "tags": [
+    "transformers",
+    "safetensors",
+    "llava",
+    "image-text-to-text",
+    "vision-language",
+    "image-to-text",
+    "ja",
+    "arxiv:2403.13187",
+    "license:apache-2.0",
+    "endpoints_compatible",
+    "region:us"
+  ],
+  "transformersInfo": {
+    "auto_model": "AutoModelForMultimodalLM",
+    "pipeline_tag": "image-text-to-text",
+    "processor": "AutoProcessor"
+  },
+  "usedStorage": 90151702963
+}
